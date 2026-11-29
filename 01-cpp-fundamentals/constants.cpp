@@ -6,11 +6,11 @@ int main() {
 
     // Declare constants
 
-    const double PI = 3.141592653589793;
-    const double GRAVITY = 9.8;
-    const int DAYS_IN_WEEK = 7;
-    const int SECONDS_IN_HOUR = 3600;
-    const double SPEED_OF_LIGHT = 299'792'458.0;
+    constexpr double PI = 3.141592653589793;
+    constexpr double GRAVITY = 9.8;
+    constexpr int DAYS_IN_WEEK = 7;
+    constexpr int SECONDS_IN_HOUR = 3600;
+    constexpr double SPEED_OF_LIGHT = 299'792'458.0;
 
     //Print constant values
 
