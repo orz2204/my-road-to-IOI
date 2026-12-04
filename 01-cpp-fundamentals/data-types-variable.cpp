@@ -28,5 +28,5 @@ int main () {
     cout<< "Weight: " << sizeof(weight) << " bytes\n";
 
     return 0;
-    
+
 }
