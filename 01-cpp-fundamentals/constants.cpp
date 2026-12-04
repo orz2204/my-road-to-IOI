@@ -1,6 +1,8 @@
 #include <iostream>
 using namespace std;
 int main() {
+    // Fast I/O: unsync C/C++ streams and untie cin from cout
+
     ios::sync_with_stdio(false);
     cin.tie (nullptr);
 
@@ -22,3 +24,4 @@ int main() {
 
     return 0;
 }
+

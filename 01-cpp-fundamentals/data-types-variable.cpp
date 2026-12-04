@@ -19,5 +19,14 @@ int main () {
     cout << "Is student: " << boolalpha << is_student << '\n';
     cout << "Weight: " << weight << '\n';
 
+    // Print memory sizes
+    cout<< "\nMemory Sizes: \n";
+    cout<< "Age: " << sizeof(age) << " bytes\n";
+    cout<< "Height: " << sizeof(height) << " bytes\n";
+    cout<< "Grade: " << sizeof(grade) << " bytes\n";
+    cout<< "Is student: " << sizeof(is_student) << " bytes\n";
+    cout<< "Weight: " << sizeof(weight) << " bytes\n";
+
     return 0;
+    
 }
